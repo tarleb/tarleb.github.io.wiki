@@ -6,6 +6,6 @@ Welcome to the tarleb.github.io wiki!
 
 [[Home]]
 
-[Home|foo]
+[[Home|foo]]
 
-[foo|Home]
+[[foo|Home]]
