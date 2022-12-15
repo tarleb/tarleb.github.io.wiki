@@ -5,4 +5,4 @@ Welcome to the tarleb.github.io wiki!
 
 [[Home]]
 
-[[foo *bar,.!]$`\| baz|Home]]
+[[foo bar baz|Home]]
