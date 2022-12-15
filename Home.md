@@ -6,4 +6,4 @@ Welcome to the tarleb.github.io wiki!
 
 [[*Home*]]
 
-[[*foo*|Home]]
+[[foo *bar*|Home]]
