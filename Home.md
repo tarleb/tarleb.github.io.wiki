@@ -4,6 +4,6 @@ Welcome to the tarleb.github.io wiki!
 ^
 * list two
 
-[[*Home*]]
+[[Home]]
 
-[[foo *bar*|Home]]
+[[foo *bar* baz|Home]]
